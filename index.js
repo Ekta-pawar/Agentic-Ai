@@ -9,7 +9,7 @@ const ai=new GoogleGenAI({
 })
 const main=async ()=>{
      const response = await ai.models.generateContent({
-      model: "gemini-helium",
+      model: "gemini-2.5-flash",
       contents: "Explain how AI works in a few words",
     });
 
